@@ -1,0 +1,7 @@
+interface:
+    display_name: 'Code Review'
+    short_description: 'Fresh end-of-task review against repo standard.'
+    default_prompt: 'Use $code-review to review the completed code changes before sending the final response.'
+
+policy:
+    allow_implicit_invocation: true

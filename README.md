@@ -1,0 +1,1 @@
+This repo holds my local development "harness" for LLMs. I'll occassionally update this with my latest improvements, but for the most part, you can consider this as "files to make developing with LLMs less annoying".
